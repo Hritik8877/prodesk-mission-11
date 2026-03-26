@@ -65,7 +65,7 @@ npm install
 
 ---
 
-## ▶ Run the App
+##  Run the App
 
 ```bash
 npm start
@@ -85,13 +85,6 @@ Run specific test:
 npm test -- LoginForm
 ```
 
----
-
-##  Screenshots (Optional)
-
-*Add screenshots of your UI here*
-
----
 
 ##  Learning Outcomes
 
